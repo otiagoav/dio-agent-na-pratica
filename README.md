@@ -75,20 +75,23 @@ Objetivo: [tirar uma ideia do papel].
 ## Minha entrega
 
 ### Configure
+<img width="824" height="505" alt="image" src="https://github.com/user-attachments/assets/d25c959d-2e56-479f-9abf-6287da79a7eb" />
 
-<img width="976" height="598" alt="image" src="https://github.com/user-attachments/assets/62e472ab-746b-487d-a634-135515c6796e" />
+
 
 ### Estudar
+<img width="712" height="844" alt="image" src="https://github.com/user-attachments/assets/ed8b7ee9-8c7a-4f0c-95e5-d60f281cc260" />
 
-<img width="958" height="427" alt="image" src="https://github.com/user-attachments/assets/bf3e61ad-4020-45b2-97ef-afa584cc39f6" />
+
 
 ### Praticar
 
-<img width="961" height="481" alt="image" src="https://github.com/user-attachments/assets/ffd96d6b-aee1-4503-bac8-38f8554900d7" />
+<img width="732" height="335" alt="image" src="https://github.com/user-attachments/assets/2b7547a7-d3bd-4f45-97ba-c44890f28722" />
+
 
 ### Planejar
+<img width="723" height="604" alt="image" src="https://github.com/user-attachments/assets/f716b528-997a-45b9-bb3f-d1df922ad706" />
 
-<img width="946" height="384" alt="image" src="https://github.com/user-attachments/assets/5946511b-ebfa-4691-8928-ef62c5c30dfe" />
 
 > Nota: Nesse como o modelo que eu estava usando no Antigravity (Sonnet 5.5 - Médio) não tinha capacidade de ler arquivos .HTML. Eu mudei pro modelo do Gemini.
 
